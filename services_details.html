@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>services_details</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <style>
+        /* Embedding CSS here for a single-file solution, 
+           but in a real project, use the separate styles2.css file below. */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff; 
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 20px;
+        }
+
+        .image-container {
+            width: 100%;
+            height: auto;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        .main-image {
+            width: 100%;
+            height: auto;
+            display: block; 
+        }
+
+        .text-block {
+            margin-bottom: 30px;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: #000; 
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .text-block {
+                font-size: 15px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 10px;
+            }
+
+            .text-block {
+                font-size: 14px;
+            }
+        }
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff; /* White background */
+    color: #333; /* Dark gray text */
+}
+
+/* Container for Centering and Max Width */
+.container {
+    max-width: 1200px; /* Max width for the content area */
+    margin: 0 auto; /* Centers the container */
+    padding: 20px; /* Inner padding */
+}
+
+/* Image Styling */
+.image-container {
+    width: 100%;
+    height: auto;
+    overflow: hidden; 
+    margin-bottom: 30px;
+}
+
+.main-image {
+    width: 100%; /* Makes the image take the full width of its container */
+    height: auto; /* Maintains the image's aspect ratio */
+    display: block; 
+}
+
+/* Text and Paragraph Styling */
+.text-block {
+    margin-bottom: 30px; /* Space after each text block */
+    line-height: 1.6; /* Comfortable line spacing */
+    font-size: 16px; /* Base font size */
+    text-align: left; 
+}
+
+/* Heading Styling (H2) */
+h2 {
+    font-size: 24px;
+    font-weight: bold; /* Headings are bold */
+    margin-top: 0; 
+    margin-bottom: 15px; /* Space below the heading */
+    color: #000; /* Black color for headings */
+}
+
+/* =================================
+RESPONSIVENESS (Media Queries)
+=================================
+*/
+
+/* 1. Tablet and smaller devices (up to 768px) */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px; 
+    }
+
+    .text-block {
+        font-size: 15px; 
+    }
+
+    h2 {
+        font-size: 20px; 
+    }
+}
+
+/* 2. Mobile phones (up to 480px) */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px; 
+    }
+
+    .text-block {
+        font-size: 14px; 
+        margin-bottom: 20px; 
+    }
+
+    h2 {
+        font-size: 18px; 
+        margin-bottom: 10px;
+    }
+}
+    </style>
+</head>
+
+
+<body  id="top">
+
+
+        <!-- Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/logo/loder-logo.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader Start -->
+
+
+
+    <header>
+  <div class="header-area" >
+    <!-- Top bar -->
+    <div class="header-top">
+      <div class="header-info-left">
+        <ul>
+          <li>+(123) 1234-567-8901</li>
+          <li><a href="mailto:info@domain.com">info@domain.com</a></li>
+          <li>Mon - Sat 8:00 - 17:30, Sunday - CLOSED</li>
+        </ul>
+      </div>
+      <div class="header-info-right">
+        <ul class="header-social">    
+          <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+          <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+          <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+          <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Header bottom -->
+    <div class="header-bottom">
+      <div class="logo">
+        <a href="index.html"><img src="assets/logo/logo.png" alt="Logo"></a>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="main-nav">
+        <ul id="navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a>
+            <ul class="submenu">
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="blog.html">Blog Details</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Pages</a>
+            <ul class="submenu">
+              <li><a href="elements.html">Element</a></li>
+              <li><a href="project_details.html">Projects Details</a></li>
+              <li><a href="services_details.html">Services Details</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact button -->
+      <div class="header-right-btn">
+        <a href="#" class="btn">Contact Now</a>
+      </div>
+
+      <!-- Mobile toggle -->
+<div class="mobile-toggle">
+  <span class="icon">☰</span> <span class="text">Menu</span>
+</div>
+
+    </div>
+  </div>
+</header>
+
+
+
+
+<!-- ====== ABOUT HERO SECTION ====== -->
+<section class="about-hero">
+  <div class="about-overlay"></div>
+  <div class="about-content">
+    <h1>SERVICES DETAILS</h1>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> / <span>Servies Details</span>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="elements-section">
+  <div class="container">
+     <div class="container">
+        <div class="image-container">
+            <img src="assets/services_details.png" alt="Two people reviewing blueprints and a tablet" class="main-image">
+        </div>
+
+        <p class="text-block">
+            Mollit anim laborum. Dvcuiis aute iruxvfg dhjkdlohr in re voluptate velit essoilumliore eu quife nrulla parihatur. Excoghceupter sfwsignjnt occa cupidatat non aute iruxvfg dhjnulipadeserunt mollitemnth incldidbnt ut.oStu layjobore moffit anim. Mollit anim laborum. Dvcuiis aute iruxvfg.
+        </p>
+        <p class="text-block">
+            Mollit anim laborum. Dvcuiis aute iruxvfg dhjkdlohr in re voluptate velit essoilumliore eu quife nrulla parihatur. Excoghceupter sfwsignjnt occa cupidatat non aute iruxvfg dhjnulipadeserunt mollitemnth incldidbnt ut.oStu layjobore moffit anim. Mollit anim laborum. Dvcuiis aute iruxvfg.
+        </p>
+
+        <h2>How can we help?</h2>
+        <p class="text-block">
+            Mollit anim laborum. Dvcuiis aute iruxvfg dhjkdlohr in re voluptate velit essoilumliore eu quife nrulla parihatur. Excoghceupter sfwsignjnt occa cupidatat non aute iruxvfg dhjnulipadeserunt mollitemnth incldidbnt ut.oStu layjobore moffit anim. Mollit anim laborum. Dvcuiis aute iruxvfg.
+        </p>
+        <p class="text-block">
+            Mollit anim laborum. Dvcuiis aute iruxvfg dhjkdlohr in re voluptate velit essoilumliore eu quife nrulla parihatur. Excoghceupter sfwsignjnt occa cupidatat non aute iruxvfg dhjnulipadeserunt mollitemnth incldidbnt ut.oStu layjobore moffit anim. Mollit anim laborum. Dvcuiis aute iruxvfg.
+        </p>
+    </div>
+
+
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-area footer-padding">
+      <div class="container">
+        <div class="footer-row">
+          <!-- 1: Logo -->
+          <div class="single-footer-caption">
+            <div class="footer-logo">
+              <a href="#"><img src="assets/logo/logo2_footer.png" alt=""></a>
+            </div>
+            <div class="footer-pera">
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do eiusmod tempor.</p>
+            </div>
+          </div>
+
+          <!-- 2: Quick Links -->
+          <div class="single-footer-caption">
+            <div class="footer-tittle">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3: Contact -->
+          <div class="single-footer-caption">
+            <div class="footer-tittle">
+              <h4>Contact</h4>
+              <p>198 West 21th Street, Suite 721 New York,NY 10010</p>
+              <ul>
+                <li><a href="#">Phone: +95 (0) 123 456 789</a></li>
+                <li><a href="#">Cell: +95 (0) 123 456 789</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 4: Newsletter + Map -->
+          <div class="single-footer-caption">
+            <div class="footer-form">
+              <form>
+                <input type="email" placeholder="Email Address">
+                <button type="submit">SIGN UP</button>
+              </form>
+            </div>
+            <div class="map-footer">
+              <img src="assets/logo/map-footer.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <!-- CopyRight -->
+        <div class="footer-copy-right">
+          <p>© <script>document.write(new Date().getFullYear());</script> All rights reserved</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

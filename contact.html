@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <style>
+      body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px; 
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+/* --- Map Placeholder Section --- */
+.map-container {
+    /* This creates the large grey box for the map image */
+    width: 100%;
+    height: 350px; /* Fixed height matching the screenshot */
+    background-image: url(assets/logo/map-footer.png); /* Light grey background */
+    margin-bottom: 40px;
+    border: 1px solid #e0e0e0; 
+    
+    /* To use your actual map image, uncomment and update the lines below:
+    background-image: url('path/to/your/map.jpg'); 
+    background-size: cover;
+    background-position: center;
+    */
+}
+
+
+/* --- Contact Section Layout (Flexbox for two columns) --- */
+.contact-section {
+    display: flex;
+    gap: 50px; /* Space between form and details */
+}
+
+.form-column {
+    flex: 2; /* Form takes 2/3 of the space */
+    min-width: 300px; 
+}
+
+.details-column {
+    flex: 1; /* Details take 1/3 of the space */
+    min-width: 200px;
+}
+
+/* --- Form Styling --- */
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 15px; 
+    position: relative; 
+}
+
+/* The pencil icon next to the textarea */
+.form-group .fa-pencil-alt {
+    position: absolute;
+    bottom: 15px;
+    right: 25px;
+    color: #ccc; /* Light grey color for the icon */
+    font-size: 15px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; 
+    outline: none;
+    font-size: 14px;
+    resize: none; 
+}
+
+.form-group input {
+    height: 40px;
+}
+
+.form-group textarea {
+    height: 150px; 
+    padding-right: 30px; /* IMPORTANT: Ensures text doesn't hide under the pencil icon */
+}
+
+/* Submit Button */
+.btn-submit {
+    background-color: #ffffff;
+    color: #ff8c42; /* Orange text */
+    border: 1px solid #ff8c42; /* Orange border */
+    padding: 10px 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- Details Column Styling --- */
+.contact-detail {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.contact-detail i {
+    font-size: 20px;
+    color: #ff8c42; /* Orange icon */
+    margin-right: 15px;
+    width: 25px; 
+    text-align: center;
+}
+
+.detail-text strong {
+    display: block;
+    font-size: 15px;
+    font-weight: normal;
+    color: #333;
+}
+
+.detail-text span {
+    display: block;
+    font-size: 13px;
+    color: #777;
+    line-height: 1.4;
+}
+
+.contact-detail.email-detail span:first-child {
+    color: #ff8c42; /* Orange email text */
+}
+
+
+/* =================================
+RESPONSIVENESS (Media Queries)
+=================================
+*/
+
+/* Tablet and smaller */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .map-container {
+        height: 250px; 
+    }
+
+    .contact-section {
+        flex-direction: column; /* Stacks the form and details */
+        gap: 30px;
+    }
+
+    .form-group {
+        flex-direction: column; /* Stacks the name and email inputs */
+        gap: 0;
+    }
+    
+    .form-group input {
+        margin-bottom: 15px; 
+    }
+
+    .form-group .fa-pencil-alt {
+        /* Adjust pencil icon position for stacked layout */
+        right: 20px; 
+        bottom: 10px;
+    }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+    </style>
+</head>
+
+<body>
+    </head>
+<body  id="top">
+
+
+        <!-- Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/logo/loder-logo.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader Start -->
+
+
+
+    <header>
+  <div class="header-area" >
+    <!-- Top bar -->
+    <div class="header-top">
+      <div class="header-info-left">
+        <ul>
+          <li>+(123) 1234-567-8901</li>
+          <li><a href="mailto:info@domain.com">info@domain.com</a></li>
+          <li>Mon - Sat 8:00 - 17:30, Sunday - CLOSED</li>
+        </ul>
+      </div>
+      <div class="header-info-right">
+        <ul class="header-social">    
+          <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+          <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+          <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+          <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Header bottom -->
+    <div class="header-bottom">
+      <div class="logo">
+        <a href="index.html"><img src="assets/logo/logo.png" alt="Logo"></a>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="main-nav">
+        <ul id="navigation">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="blog.html">Blog</a>
+            <ul class="submenu">
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="blog.html">Blog Details</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Pages</a>
+            <ul class="submenu">
+              <li><a href="elements.html">Element</a></li>
+              <li><a href="project_details.html">Projects Details</a></li>
+              <li><a href="services_details.html">Services Details</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact button -->
+      <div class="header-right-btn">
+        <a href="#" class="btn">Contact Now</a>
+      </div>
+
+      <!-- Mobile toggle -->
+<div class="mobile-toggle">
+  <span class="icon">☰</span> <span class="text">Menu</span>
+</div>
+
+    </div>
+  </div>
+</header>
+
+
+
+
+<!-- ====== ABOUT HERO SECTION ====== -->
+<section class="about-hero">
+  <div class="about-overlay"></div>
+  <div class="about-content">
+    <h1>CONTACT</h1>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> / <span>Contact</span>
+    </div>
+  </div>
+</section>
+
+
+
+        <div class="container">
+        
+        <div class="map-container">
+            </div>
+        
+        <h2>Get in Touch</h2>
+
+        <div class="contact-section">
+            <div class="form-column">
+                <form>
+                    <div class="form-group">
+                        <textarea placeholder="Enter Message" required></textarea>
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" placeholder="Enter your name" required>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="text" placeholder="Enter Subject" required>
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        SEND
+                    </button>
+                </form>
+            </div>
+
+            <div class="details-column">
+                
+                <div class="contact-detail">
+                    <i class="fas fa-home"></i>
+                    <div class="detail-text">
+                        <strong>Buttonwood, California.</strong>
+                        <span>Rosemead, CA 91770</span>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <i class="fas fa-phone-alt"></i>
+                    <div class="detail-text">
+                        <strong>+1 253 565 2365</strong>
+                        <span>Mon to Fri 9am to 6pm</span>
+                    </div>
+                </div>
+
+                <div class="contact-detail email-detail">
+                    <i class="fas fa-envelope"></i>
+                    <div class="detail-text">
+                        <span>support@colorlib.com</span>
+                        <span>Send us your query anytime!</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-area footer-padding">
+      <div class="container">
+        <div class="footer-row">
+          <!-- 1: Logo -->
+          <div class="single-footer-caption">
+            <div class="footer-logo">
+              <a href="#"><img src="assets/logo/logo2_footer.png" alt=""></a>
+            </div>
+            <div class="footer-pera">
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do eiusmod tempor.</p>
+            </div>
+          </div>
+
+          <!-- 2: Quick Links -->
+          <div class="single-footer-caption">
+            <div class="footer-tittle">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 3: Contact -->
+          <div class="single-footer-caption">
+            <div class="footer-tittle">
+              <h4>Contact</h4>
+              <p>198 West 21th Street, Suite 721 New York,NY 10010</p>
+              <ul>
+                <li><a href="#">Phone: +95 (0) 123 456 789</a></li>
+                <li><a href="#">Cell: +95 (0) 123 456 789</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 4: Newsletter + Map -->
+          <div class="single-footer-caption">
+            <div class="footer-form">
+              <form>
+                <input type="email" placeholder="Email Address">
+                <button type="submit">SIGN UP</button>
+              </form>
+            </div>
+            <div class="map-footer">
+              <img src="assets/logo/map-footer.png" alt="">
+            </div>
+          </div>
+        </div>
+
+        <!-- CopyRight -->
+        <div class="footer-copy-right">
+          <p>© <script>document.write(new Date().getFullYear());</script> All rights reserved</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
